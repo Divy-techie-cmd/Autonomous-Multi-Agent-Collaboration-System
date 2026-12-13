@@ -1,49 +1,50 @@
-&#x20;\<div align="center">
+ 
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,30:172554,70:4F46E5,100:06B6D4&text=MULTI-AGENT%20COLLABORATION&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=INTELLIGENT%20AI%20TEAM%20SUCCESS%20PREDICTION&descSize=15&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=230\&color=0:050816,30:172554,70:4F46E5,100:06B6D4\&text=MULTI-AGENT%20COLLABORATION\&fontSize=34\&fontColor=ffffff\&fontAlignY=38\&desc=INTELLIGENT%20AI%20TEAM%20SUCCESS%20PREDICTION\&descSize=15\&descAlignY=60\&animation=fadeIn)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,30:172554,70:4F46E5,100:06B6D4&text=MULTI-AGENT%20COLLABORATION&fontSize=34&fontColor=ffffff&fontAlignY=38&desc=INTELLIGENT%20AI%20TEAM%20SUCCESS%20PREDICTION&descSize=15&descAlignY=60&animation=fadeIn" width="100%"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=Welcome+to+Multi-Agent+Collaboration;Predicting+AI+Team+Success+with+Machine+Learning;Synthetic+Data+%7C+Feature+Engineering+%7C+ML;Building+Intelligent+Predictive+Systems](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=700\&size=20\&duration=2500\&pause=900\&color=00D4FF\&center=true\&vCenter=true\&width=850\&lines=Welcome+to+Multi-Agent+Collaboration;Predicting+AI+Team+Success+with+Machine+Learning;Synthetic+Data+%7C+Feature+Engineering+%7C+ML;Building+Intelligent+Predictive+Systems)" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=20&duration=2500&pause=900&color=00D4FF&center=true&vCenter=true&width=850&lines=Welcome+to+Multi-Agent+Collaboration;Predicting+AI+Team+Success+with+Machine+Learning;Synthetic+Data+%7C+Feature+Engineering+%7C+ML;Building+Intelligent+Predictive+Systems" />
 
-\<br/>
+<br/>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\</p>
+<p>
+<img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/github/stars/Divya-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge&logo=github&color=yellow](https://img.shields.io/github/stars/Divya-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge\&logo=github\&color=yellow)"/>
-&#x20; \<img src="[https://img.shields.io/github/forks/Divya-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge&logo=github&color=blue](https://img.shields.io/github/forks/Divya-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge\&logo=github\&color=blue)"/>
-&#x20; \<img src="[https://img.shields.io/github/last-commit/Divya-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge&color=success](https://img.shields.io/github/last-commit/Divya-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge\&color=success)"/>
-&#x20; \<img src="[https://img.shields.io/badge/License-MIT-green?style=for-the-badge](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)"/>
-\</p>
+<p>
+<img src="https://img.shields.io/github/stars/Divy-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge&logo=github&color=yellow"/>
+<img src="https://img.shields.io/github/forks/Divy-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge&logo=github&color=blue"/>
+<img src="https://img.shields.io/github/last-commit/Divy-techie-cmd/Multi-Agent-Collaboration?style=for-the-badge&color=success"/>
+<img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge"/>
+</p>
 
-\<br/>
+<br/>
 
 **An end-to-end machine learning system for predicting the success of simulated collaborating agent teams.**
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/Divya-techie-cmd/Multi-Agent-Collaboration](https://github.com/Divya-techie-cmd/Multi-Agent-Collaboration)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Divy-techie-cmd/Multi-Agent-Collaboration">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ## 🌌 PROJECT VISUALIZATION
 
-\<img src="[https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif](https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif)" width="65%" alt="Animated technology visualization"/>
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="65%" alt="Animated technology visualization"/>
 
-\</div>
+</div>
 
 ---
 
@@ -70,35 +71,35 @@ The project implements a complete machine learning pipeline:
 
 ## ⚡ 02. PROJECT HIGHLIGHTS
 
-\<div align="center">
+<div align="center">
 
-\<table>
-\<tr>
-\<td align="center" width="33%">
-\<img src="[https://img.shields.io/badge/2,000-Synthetic%20Records-00D4FF?style=for-the-badge](https://img.shields.io/badge/2,000-Synthetic%20Records-00D4FF?style=for-the-badge)"/>
-\<br/>\<b>Dataset Generation\</b>
-\<br/>Simulated agent-team observations
-\</td>
-\<td align="center" width="33%">
-\<img src="[https://img.shields.io/badge/4-ML%20Algorithms-8B5CF6?style=for-the-badge](https://img.shields.io/badge/4-ML%20Algorithms-8B5CF6?style=for-the-badge)"/>
-\<br/>\<b>Model Comparison\</b>
-\<br/>Four classification algorithms
-\</td>
-\<td align="center" width="33%">
-\<img src="[https://img.shields.io/badge/3--Fold-Cross%20Validation-22C55E?style=for-the-badge](https://img.shields.io/badge/3--Fold-Cross%20Validation-22C55E?style=for-the-badge)"/>
-\<br/>\<b>Model Selection\</b>
-\<br/>ROC-AUC-based selection
-\</td>
-\</tr>
-\</table>
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/2,000-Synthetic%20Records-00D4FF?style=for-the-badge"/>
+<br/><b>Dataset Generation</b>
+<br/>Simulated agent-team observations
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/4-ML%20Algorithms-8B5CF6?style=for-the-badge"/>
+<br/><b>Model Comparison</b>
+<br/>Four classification algorithms
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/3--Fold-Cross%20Validation-22C55E?style=for-the-badge"/>
+<br/><b>Model Selection</b>
+<br/>ROC-AUC-based selection
+</td>
+</tr>
+</table>
 
-\</div>
+</div>
 
 ---
 
 ## 🏗️ 03. SYSTEM ARCHITECTURE
 
-\<div align="center">
+<div align="center">
 
 ```mermaid
 flowchart TD
@@ -128,7 +129,7 @@ flowchart TD
     style J fill:#134e4a,stroke:#2dd4bf,color:#fff
 ```
 
-\</div>
+</div>
 
 ---
 
@@ -138,30 +139,30 @@ The project generates **2,000 synthetic observations** representing different ag
 
 ### Input Features
 
-| Feature           | Description                                 |
-| :---------------- | :------------------------------------------ |
-| `num_agents`      | Number of agents participating in a team    |
-| `task_complexity` | Difficulty level of the assigned task       |
-| `messages`        | Number of messages exchanged between agents |
-| `agent_skill`     | Average skill level of the agents           |
+| Feature | Description |
+| :--- | :--- |
+| `num_agents` | Number of agents participating in a team |
+| `task_complexity` | Difficulty level of the assigned task |
+| `messages` | Number of messages exchanged between agents |
+| `agent_skill` | Average skill level of the agents |
 
 ### Engineered Features
 
-| Feature                | Formula                         | Purpose                           |
-| :--------------------- | :------------------------------ | :-------------------------------- |
+| Feature | Formula | Purpose |
+| :--- | :--- | :--- |
 | `skill_per_complexity` | `agent_skill / task_complexity` | Skill relative to task difficulty |
-| `messages_per_agent`   | `messages / num_agents`         | Communication per agent           |
+| `messages_per_agent` | `messages / num_agents` | Communication per agent |
 
 ### Prediction Target
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/TARGET-task__success-8B5CF6?style=for-the-badge](https://img.shields.io/badge/TARGET-task__success-8B5CF6?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/TARGET-task__success-8B5CF6?style=for-the-badge"/>
 
-\<img src="[https://img.shields.io/badge/1-SUCCESS-22C55E?style=for-the-badge](https://img.shields.io/badge/1-SUCCESS-22C55E?style=for-the-badge)"/>
-\<img src="[https://img.shields.io/badge/0-FAILURE-EF4444?style=for-the-badge](https://img.shields.io/badge/0-FAILURE-EF4444?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/1-SUCCESS-22C55E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/0-FAILURE-EF4444?style=for-the-badge"/>
 
-\</div>
+</div>
 
 ---
 
@@ -169,12 +170,12 @@ The project generates **2,000 synthetic observations** representing different ag
 
 Four classification algorithms are evaluated to identify the best-performing model.
 
-| Algorithm           | Model Family        | Purpose                     |
-| :------------------ | :------------------ | :-------------------------- |
-| Logistic Regression | Linear Model        | Baseline classification     |
-| Random Forest       | Bagging Ensemble    | Robust tree-based learning  |
-| Extra Trees         | Randomized Ensemble | Randomized decision trees   |
-| Gradient Boosting   | Boosting Ensemble   | Sequential error correction |
+| Algorithm | Model Family | Purpose |
+| :--- | :--- | :--- |
+| Logistic Regression | Linear Model | Baseline classification |
+| Random Forest | Bagging Ensemble | Robust tree-based learning |
+| Extra Trees | Randomized Ensemble | Randomized decision trees |
+| Gradient Boosting | Boosting Ensemble | Sequential error correction |
 
 ### 🏆 Model Selection Methodology
 
@@ -193,29 +194,29 @@ Actual scores are generated by running the training pipeline.
 
 ## 📊 06. TECHNOLOGY STACK
 
-\<div align="center">
+<div align="center">
 
 ### Programming Language
 
-\<img src="[https://skillicons.dev/icons?i=python&theme=dark](https://skillicons.dev/icons?i=python\&theme=dark)" />
+<img src="https://skillicons.dev/icons?i=python&theme=dark" />
 
 ### Data Science & Machine Learning
 
-\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Joblib-3776AB?style=for-the-badge](https://img.shields.io/badge/Joblib-3776AB?style=for-the-badge)"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Joblib-3776AB?style=for-the-badge"/>
 
 ### Visualization & Dashboard
 
-\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge\&logo=python\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
 
 ### Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark"/>
 
-\</div>
+</div>
 
 ---
 
@@ -225,22 +226,22 @@ The project includes an interactive dashboard that allows users to explore model
 
 ### Dashboard Features
 
-| Feature                 | Functionality                            |
-| :---------------------- | :--------------------------------------- |
+| Feature | Functionality |
+| :--- | :--- |
 | 🎯 Prediction Interface | Predict task success using custom inputs |
-| 📊 Dataset Analytics    | Explore synthetic data                   |
-| 📈 Model Evaluation     | View model performance results           |
-| 📥 CSV Export           | Download generated results               |
+| 📊 Dataset Analytics | Explore synthetic data |
+| 📈 Model Evaluation | View model performance results |
+| 📥 CSV Export | Download generated results |
 
-\<div align="center">
+<div align="center">
 
 **Dashboard Preview**
 
-\<img src="[https://placehold.co/900x450/0B1020/00D4FF?text=STREAMLIT+DASHBOARD+SCREENSHOT+HERE](https://placehold.co/900x450/0B1020/00D4FF?text=STREAMLIT+DASHBOARD+SCREENSHOT+HERE)" width="90%" alt="Replace with an actual dashboard screenshot"/>
+<img src="https://placehold.co/900x450/0B1020/00D4FF?text=STREAMLIT+DASHBOARD+SCREENSHOT+HERE" width="90%" alt="Replace with an actual dashboard screenshot"/>
 
-\<sub>Replace this placeholder with a screenshot of your actual Streamlit dashboard.\</sub>
+<sub>Replace this placeholder with a screenshot of your actual Streamlit dashboard.</sub>
 
-\</div>
+</div>
 
 ---
 
@@ -268,15 +269,15 @@ Multi-Agent-Collaboration/
 
 **Main Components**
 
-| File               | Responsibility                       |
-| :----------------- | :----------------------------------- |
-| `app.py`           | Streamlit dashboard                  |
-| `main.py`          | Training and evaluation pipeline     |
-| `generate_data.py` | Synthetic data generation            |
-| `data_loader.py`   | Data loading and feature engineering |
-| `model.py`         | Model training and selection         |
-| `requirements.txt` | Python dependencies                  |
-| `outputs/`         | Generated models, charts and results |
+| File | Responsibility |
+| :--- | :--- |
+| `app.py` | Streamlit dashboard |
+| `main.py` | Training and evaluation pipeline |
+| `generate_data.py` | Synthetic data generation |
+| `data_loader.py` | Data loading and feature engineering |
+| `model.py` | Model training and selection |
+| `requirements.txt` | Python dependencies |
+| `outputs/` | Generated models, charts and results |
 
 ---
 
@@ -291,7 +292,7 @@ Multi-Agent-Collaboration/
 ### Step 1 — Clone Repository
 
 ```bash
-git clone https://github.com/Divya-techie-cmd/Multi-Agent-Collaboration.git
+git clone https://github.com/Divy-techie-cmd/Multi-Agent-Collaboration.git
 
 cd Multi-Agent-Collaboration
 ```
@@ -340,11 +341,11 @@ python main.py
 streamlit run app.py
 ```
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://img.shields.io/badge/STATUS-READY%20TO%20RUN-22C55E?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/STATUS-READY%20TO%20RUN-22C55E?style=for-the-badge\&logo=python\&logoColor=white)"/>
+<img src="https://img.shields.io/badge/STATUS-READY%20TO%20RUN-22C55E?style=for-the-badge&logo=python&logoColor=white"/>
 
-\</div>
+</div>
 
 ---
 
@@ -352,18 +353,16 @@ streamlit run app.py
 
 After executing `main.py`, the `outputs/` directory stores generated artifacts.
 
-| Artifact          | Description                   |
-| :---------------- | :---------------------------- |
-| Model Leaderboard | Model comparison results      |
-| Results CSV       | Evaluation data               |
-| Charts            | Generated visualizations      |
-| Best Model        | Serialized trained classifier |
+| Artifact | Description |
+| :--- | :--- |
+| Model Leaderboard | Model comparison results |
+| Results CSV | Evaluation data |
+| Charts | Generated visualizations |
+| Best Model | Serialized trained classifier |
 
 ---
 
 ## 🔮 11. FUTURE ROADMAP
-
-\<div align="left">
 
 - [ ] Hyperparameter optimization using GridSearchCV and Optuna.
 - [ ] SHAP-based model explainability.
@@ -373,37 +372,39 @@ After executing `main.py`, the `outputs/` directory stores generated artifacts.
 - [ ] FastAPI prediction service.
 - [ ] Advanced interactive analytics.
 
-\</div>
-
 ---
 
 ## 👨‍💻 12. ABOUT THE DEVELOPER
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=DIVYTOSH+UPADHYAY;AI+ENGINEER;MACHINE+LEARNING+ENTHUSIAST;DATA+SCIENCE+%7C+GENERATIVE+AI](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=700\&size=27\&duration=2500\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=600\&lines=DIVYTOSH+UPADHYAY;AI+ENGINEER;MACHINE+LEARNING+ENTHUSIAST;DATA+SCIENCE+%7C+GENERATIVE+AI)" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=27&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=DIVYTOSH+UPADHYAY;AI+ENGINEER;MACHINE+LEARNING+ENTHUSIAST;DATA+SCIENCE+%7C+GENERATIVE+AI" />
 
 **AI Engineer | Machine Learning | Data Science | Generative AI**
 
 Building practical AI, automation, and data-driven solutions.
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/Divya-techie-cmd](https://github.com/Divya-techie-cmd)"> \<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github)"/> \</a>
+<a href="https://github.com/Divy-techie-cmd">
+<img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github"/>
+</a>
 
-\<a href="[https://linkedin.com/in/divytosh-upadhyay-250387290](https://linkedin.com/in/divytosh-upadhyay-250387290)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)"/> \</a>
+<a href="https://linkedin.com/in/divytosh-upadhyay-250387290">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
 ## ⭐ SUPPORT THIS PROJECT
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=19&duration=2500&pause=1000&color=FACC15&center=true&vCenter=true&width=600&lines=If+you+like+this+project%2C+give+it+a+STAR!;Fork+%7C+Explore+%7C+Contribute+%7C+Innovate](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=700\&size=19\&duration=2500\&pause=1000\&color=FACC15\&center=true\&vCenter=true\&width=600\&lines=If+you+like+this+project%2C+give+it+a+STAR!;Fork+%7C+Explore+%7C+Contribute+%7C+Innovate)" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=19&duration=2500&pause=1000&color=FACC15&center=true&vCenter=true&width=600&lines=If+you+like+this+project%2C+give+it+a+STAR!;Fork+%7C+Explore+%7C+Contribute+%7C+Innovate" />
 
-\<br/>
+<br/>
 
 ⭐ Star this repository.
 
@@ -413,22 +414,22 @@ Building practical AI, automation, and data-driven solutions.
 
 💡 Suggest improvements.
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=Divya-techie-cmd&repo=Multi-Agent-Collaboration&style=for-the-badge&color=blueviolet&label=PROJECT+VISITORS](https://komarev.com/ghpvc/?username=Divya-techie-cmd\&repo=Multi-Agent-Collaboration\&style=for-the-badge\&color=blueviolet\&label=PROJECT+VISITORS)"/>
+<img src="https://komarev.com/ghpvc/?username=Divy-techie-cmd&repo=Multi-Agent-Collaboration&style=for-the-badge&color=blueviolet&label=PROJECT+VISITORS"/>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:050816&height=150&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:4F46E5,100:050816\&height=150\&section=footer\&animation=fadeIn)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4F46E5,100:050816&height=150&section=footer&animation=fadeIn"/>
 
 ### ⚡ TURNING DATA INTO INTELLIGENCE.
 
 **BUILT WITH PYTHON • MACHINE LEARNING • CURIOSITY**
 
-\<sub>© 2026 Divytosh Upadhyay | Multi-Agent Collaboration\</sub>
+<sub>© 2026 Divytosh Upadhyay | Multi-Agent Collaboration</sub>
 
-\</div>
+</div>
